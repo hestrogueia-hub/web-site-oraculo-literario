@@ -1,0 +1,179 @@
+    :root{
+        --cor-fundo: rgb(213, 235, 250);
+        --cor-barra-de-navegação: #2d608e;
+        --cor-fonte-titulo: #967a4f;
+        --cor-fonte-oráculo-literário: #1a4a83;
+        --cor-botão-explorar: #1a4a83;
+    }
+
+body{
+    background-image: url(imagens/melhoresLivros/download\ \(13\).jpg);
+    background-repeat: no-repeat;
+    background-size: 5000px;
+    background-attachment: fixed;
+    background-position: center;
+}
+.curiosidadesTexto{
+    font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  text-align: center;
+}
+.overlay-img {
+  position: fixed;
+  bottom: -250px; /* distância da parte de baixo */
+  right: -100px;  /* distância da lateral direita */
+  width: 600px; /* ajuste o tamanho como preferir */
+  height: auto;
+  z-index: -1; /* Reduzido para ficar abaixo do conteúdo */
+  pointer-events: none; /* Garante que ela não atrapalhe cliques em elementos da página */
+}
+
+.minha-navbar{
+    background-color: var(--cor-barra-de-navegação);
+    height: 80px;
+    
+}
+.navbar-brand{
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    color: var(--cor-fonte-titulo) !important;
+     font-family: "Notable", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50px !important;
+}
+.carousel {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  box-shadow: 5px 5px 10px gray;
+  object-fit: cover;
+}
+
+
+.parte1{
+      font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-top: 60px;
+  font-size: 40px;
+}
+.parte2{
+    color:var(--cor-fonte-oráculo-literário) ;
+    font-family: "Bebas Neue", sans-serif;
+    font-style: normal;
+    height: 40px;
+    font-size: 50px;
+}
+.parte1,.parte2{
+    text-shadow: 5px 5px 10px gray;
+}
+.texto{
+    margin-top: 30px;
+    font-size: 20px;
+}
+.carousel-item img {
+  width: auto;
+  height: 400px; 
+  object-fit: cover; /*Preenche sem esticar*/
+}
+.destaques{
+    background-color: var(--cor-botão-explorar);
+    color: white;
+    border-radius: 25px;
+    margin-top: 20px;
+    color: var(--cor-fonte-titulo) !important;
+    font-family: "Abril Fatface", serif;
+    font-style: normal;
+    font-size: 50px;
+}
+.cards{
+    margin-left: 120px;
+}
+.card {
+  background-color: #fff; /* Fundo branco */
+  border-radius: 10px; /* Cantos arredondados */
+  box-shadow: 1 4px 8px rgba(0,0,0,0.1); /* Sombra suave */
+  padding: 15px; /* Espaçamento interno */
+  margin-bottom: 20px; /* Espaçamento entre os cards verticalmente */
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Pequeno efeito de hover */
+}
+
+.card-img-top {
+  width: 100%;
+  height: 250px; /* Ajuste altura fixa */
+  object-fit: cover; /* Imagem preenche sem distorcer */
+  border-radius: 8px;
+}
+
+.card-img-top {
+  height: 200px; /* ajuste conforme preferir */
+  object-fit: cover;
+}
+.titulo{
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    color: var(--cor-fonte-titulo) !important;
+    font-family: "Abril Fatface", serif;
+    font-style: normal;
+    font-size: 50px;
+    margin-top: 100px;
+}
+.rodape{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+form{
+    background-color: #f1f1f1; 
+    padding: 30px;
+     border-radius: 10px;
+}
+.equipe1{
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    color: #947a53 !important;
+      font-family: "Notable", sans-serif !important;
+  font-weight: 400;
+  font-style: normal;
+    margin-top: 60px;
+}
+.equipe-segunda{
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    color: var(--cor-fonte-titulo) !important;
+    font-family: "Abril Fatface", serif;
+    font-style: normal;
+    font-size: 25px;
+    margin-top: 10px;
+}
+.logo{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.meu-botao {
+  background-color: var(--cor-botão-explorar);  
+  border-color:var(--cor-botão-explorar); 
+  height: 50px;
+  width: auto;    
+}
+.meu-botao:hover {
+  background-color: #0086c9;  /* cor no hover */
+  border-color: #0086c9;
+}
+
+.pequenoTexto{
+      display: flex;
+    
+    align-items: center; /* Centraliza o conteúdo dentro do bloco de texto */
+}

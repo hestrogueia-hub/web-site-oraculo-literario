@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pagina inicial</title>
+  <link rel="stylesheet" href="index.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="icon" href="Livro e Olho Minimalista.png" type="image/png" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bebas+Neue&display=swap');
+  </style>
+  <style> @import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Diplomata&family=Geist:wght@100..900&family=Gravitas+One&family=Manrope:wght@200..800&family=Unbounded:wght@200..900&display=swap'); </style> <style> @import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Diplomata&family=Geist:wght@100..900&family=Gravitas+One&family=Lobster&family=Manrope:wght@200..800&family=Unbounded:wght@200..900&display=swap'); </style> <style> @import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Serif+Display:ital@0;1&family=Geist:wght@100..900&family=Gravitas+One&family=Manrope:wght@200..800&family=Unbounded:wght@200..900&display=swap'); </style> <style> @import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Geist:wght@100..900&family=Gravitas+One&family=Manrope:wght@200..800&family=Unbounded:wght@200..900&display=swap'); </style>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Notable&display=swap');
+</style>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+<link rel="icon" href="Livro e Olho Minimalista.png" type="image/png" >
+</head>
+<body>
+
+  <nav class="navbar minha-navbar fixed-top">
+    <div class="container-fluid">
+      <div class="navbar-brand">
+        <a class="navbar-brand position-absolute start-50 translate-middle-x" href="index.html">ORÁCULO LITERÁRIO</a>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end"  id="offcanvasNavbar">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title">Menu</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown">Sobre Nós</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="curiosidades.html">Curiosidades</a></li>
+                <li><a class="dropdown-item" href="autores.html">Melhores autores</a></li>
+                <li><a class="dropdown-item" href="terceira.html">Quem somos</a></li>
+                <li><a class="dropdown-item" href="quarta.html">Entrar em Contato</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<img src="imagens/melhoresLivros/48c8138c-3e46-43be-a42a-55769e406b75.png" class="overlay-img" alt="Imagem sobre o fundo">
+
+
+
+  <!-- Carrossel com fundo -->
+  <div class="container-carousel" style="background-color: #d8d8d8; height: 400px; max-width: 1570px; margin: 80px auto 0; position: relative;">
+    <div id="carouselExampleIndicators" class="carousel slide" style="height: 100%;">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="imagens/melhoresLivros/2.png" class="d-block w-100" alt="Slide 1" height="360px" width="1570px">
+        </div>
+        <div class="carousel-item">
+          <img src="imagens/melhoresLivros/1.png" class="d-block w-100" alt="Slide 2" height="360px" width="1570px">
+        </div>
+        <div class="carousel-item">
+          <img src="imagens/melhoresLivros/5.png" class="d-block w-100" alt="Slide 3" height="360px" width="1570px">
+        </div>
+        <div class="carousel-item">
+          <img src="imagens/melhoresLivros/3.png" class="d-block w-100" alt="Slide 4" height="360px" width="1570">
+        </div>
+        <div class="carousel-item">
+          <img src="imagens/melhoresLivros/Os maiores livros da literatura greco-romana (1).png" class="d-block w-100" alt="Slide 5" height="360px" width="1570">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Seção de boas-vindas -->
+  <div class="container text-center mt-5">
+    <div class="row">
+      <div class="col-12">
+        <div class="parte1">BEM VINDO AO</div>
+        <div class="parte2">ORÁCULO LITERÁRIO</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container text-center">
+    <div class="row">
+      <div class="col-12">
+        <div class="texto">
+          <p class="curiosidadesTexto">Se você é apaixonado por histórias de deuses, heróis e criaturas lendárias, um site com recomendações de livros sobre mitologia grega e romana é o lugar ideal para começar sua jornada. Lá, você encontrará indicações de obras clássicas como A Ilíada, A Odisseia e Metamorfoses, além de releituras modernas e acessíveis, pensadas para leitores de todas as idades. É uma excelente forma de explorar a riqueza dessas tradições mitológicas que, ainda hoje, continuam influenciando a literatura, o cinema e a cultura em geral.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Destaques -->
+  <div class="container text-center">
+    <div class="row">
+      <div class="col-12">
+        <div class="destaques">
+          <h2>As maiores curiosidades</h2>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Cards -->
+<div class="container py-5">
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPbX0kKkAKJhQ795VpkMS11GTI-yLKKYWq7A&s" class="card-img-top" alt="Imagem do Card 1">
+          <div class="card-body">
+            <h5 class="card-title">Os Deuses Gregos Eram Muito Humanos</h5>
+            <p class="card-text">Embora os deuses gregos fossem imortais e poderosos, eles possuíam falhas humanas, como ciúmes, vingança, e até mesmo paixões incontroláveis. Por exemplo, Zeus, o líder dos deuses, teve muitos casos extraconjugais, o que gerava constantes tensões no Olimpo.</p>
+           
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://aventurasnahistoria.com.br/wp-content/uploads/capa_hercules_story.jpeg" class="card-img-top" alt="Imagem do Card 2">
+          <div class="card-body">
+            <h5 class="card-title">O Mito de Hércules e os 12 Trabalhos</h5>
+            <p class="card-text">Hércules (Heracles na mitologia grega) foi desafiado a completar 12 trabalhos impossíveis como punição por matar sua esposa e filhos, após ser manipulado por Hera. Esses trabalhos incluem matar a Hidra de Lerna e capturar o Cervo de Cerinéia, cada um mais difícil que o outro.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://static.wixstatic.com/media/ee339e_94c4a986d4174480a53eab6b9272ea01~mv2.jpg/v1/fill/w_420,h_420,al_c,lg_1,q_80/ee339e_94c4a986d4174480a53eab6b9272ea01~mv2.jpg" class="card-img-top" alt="Imagem do Card 3">
+          <div class="card-body">
+            <h5 class="card-title">O Labirinto de Creta e o Minotauro</h5>
+            <p class="card-text">O famoso Labirinto, construído pelo arquiteto Dédalo, abrigava o Minotauro, uma criatura com corpo de homem e cabeça de touro. O herói Teseu conseguiu matar o Minotauro e escapar do labirinto com a ajuda de um fio mágico dado por Ariadne.</p>
+           
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlDHs9cNPuhHe5c0upkZh4ZwIVcjnwB3S_3g&s" class="card-img-top" alt="Imagem do Card 4">
+          <div class="card-body">
+            <h5 class="card-title">Os Deuses Romanos e Seus "Contrapontos" Gregos</h5>
+            <p class="card-text">Muitos deuses romanos têm equivalentes na mitologia grega, mas com nomes diferentes. Por exemplo, o deus grego Zeus é equivalente ao romano Júpiter, Afrodite corresponde a Vênus, e Ares a Marte. No entanto, a personalidade e os aspectos das divindades podem variar entre as duas culturas.</p>
+           
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://lh3.googleusercontent.com/8Op2Y1vU5-BIKQKok_yPcYq8ldZXA7aSvoq-jGWMWKBIVmAfhynWT8XdavCTBoL8sBz86bXLqW9q3WdHY8ai3Jy31YeKA4pa3EqcfZGs16vrgLjntL4Yd2S2AMdBZxD0ghPKxKLX=s0" class="card-img-top" alt="Imagem do Card 5">
+          <div class="card-body">
+            <h5 class="card-title">Os Mitos de Criação: Gaia e Urano</h5>
+            <p class="card-text">Na mitologia grega, o mundo começou com o caos, e de lá nasceram os primeiros deuses, como Gaia (a Terra) e Urano (o Céu). O mito de Urano sendo castrado por seu filho Cronos é um dos mais perturbadores e simboliza a ascensão de uma nova geração de deuses.</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://aventurasnahistoria.com.br/wp-content/uploads/hades_capa.jpeg" class="card-img-top" alt="Imagem do Card 6">
+          <div class="card-body">
+            <h5 class="card-title">Hades, o Deus do Submundo, Não Era "Maligno"</h5>
+            <p class="card-text">Ao contrário da visão popular, Hades não era o deus do mal, mas sim o governante do submundo e dos mortos. Ele era responsável por manter a ordem no reino dos mortos e garantir que as almas seguissem seu destino após a morte. Seu domínio era necessário para o equilíbrio do cosmos.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://static.todamateria.com.br/upload/gu/er/guerra-de-troia-og.jpg" class="card-img-top" alt="Imagem do Card 7">
+          <div class="card-body">
+            <h5 class="card-title">O Cavalo de Troia: Uma Estratégia de Engano</h5>
+            <p class="card-text">Na mitologia grega, o famoso Cavalo de Troia foi uma estratégia de engano dos gregos para entrar na cidade de Troia durante a Guerra de Troia. Milhares de soldados gregos se esconderam dentro de um enorme cavalo de madeira, e, ao serem levados para dentro da cidade, saíram e destruíram Troia.</p>
+        
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://super.abril.com.br/wp-content/uploads/2024/03/2503-amazonas-lendas-gregas-super-site.jpg?quality=70&strip=info&w=720&h=440&crop=1" class="card-img-top" alt="Imagem do Card 8">
+          <div class="card-body">
+            <h5 class="card-title">As Amazonas: Guerreiras Femininas</h5>
+            <p class="card-text">As Amazonas eram um grupo de mulheres guerreiras, frequentemente representadas em batalha contra heróis masculinos. Elas eram descendentes de Ares, o deus da guerra, e eram conhecidas por sua habilidade em combate. Heróis como Hércules e Aquiles enfrentaram as Amazonas em várias histórias mitológicas.</p>
+           
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 9 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://preview.redd.it/analysis-of-phaethon-helios-academy-sunbringer-and-the-v0-ksh7mmfer4re1.png?width=900&format=png&auto=webp&s=93bd8263fff97033857517daffb04f72cb5c2bcb" class="card-img-top" alt="Imagem do Card 9">
+          <div class="card-body">
+            <h5 class="card-title">A Lenda de Phaeton</h5>
+            <p class="card-text">Phaeton, filho do deus Hélio (o sol), tentou dirigir a carruagem solar de seu pai, mas não conseguiu controlar os cavalos, levando o carro solar a se aproximar demais da Terra, ameaçando destruí-la. Zeus então teve que matar Phaeton com um raio para salvar o mundo, o que acabou criando o deserto da Líbia, de onde surgiram as serpentes.</p>
+            
+          </div>
+        </div>
+      </div>
+  </div>
+
+  <!-- Rodapé -->
+  <footer class="text-center py-3 mt-5">
+    <p class="mb-0">Feito por Heloísa E. e Nicole E. Nunes</p>
+ 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
